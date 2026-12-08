@@ -907,4 +907,4 @@
     init();
   }
 })();
-// Updated JavaScript module for Experiment 11
+// Experiment 13: Enhanced Farmer Marketplace functionality
